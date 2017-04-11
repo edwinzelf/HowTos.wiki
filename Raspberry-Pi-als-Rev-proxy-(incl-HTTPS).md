@@ -1,10 +1,10 @@
 Drie onderdelen:
-- [[NGINX|#NGINX]]
-- NGINX
-- Let's Encrypt
-- Fail2ban
+- [NGINX](#NGINX) 
+- [Let's Encrypt](#letsencrypt)
+- [Fail2ban](#Fail2ban)
 
 <a name="NGINX"/>
+
 ## NGINX:
 ### Locaties van mappen:
 /etc/nginx                  # root nginx map  
@@ -178,6 +178,8 @@ server {
     }
 }
 ```
+<a name="letsencrypt"/>
+
 ## Lets Encrypt
 ### Instaleren:
 `sudo apt-get install git`
@@ -199,6 +201,8 @@ De eerste keer wordt om een email adres gevrraagd voor recovery.
 ```
 0 6 \* \* \* /etc/letsencrypt/certbot-auto renew --text &gt;&gt; /etc/letsencrypt/certbot-cron.log &amp;&amp; sudo service nginx reload
 ```
+<a name="Fail2ban"/>
+
 ## fail2ban
 Fail2ban kijkt in error logs van nginx of foutief wordt ingelogd op nginx. Als dit wel het geval is, wordt na 3 pogingen het ip adres geblokkeerd in de FW (IPTABLES).
 ### Install
