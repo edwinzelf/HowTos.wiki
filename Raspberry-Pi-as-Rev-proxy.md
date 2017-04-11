@@ -1,5 +1,5 @@
 Drie onderdelen:
-- [NGINX](#NGINX) 
+- [NGINX](#NGINX)
 - [Let's Encrypt](#letsencrypt)
 - [Fail2ban](#Fail2ban)
 
@@ -12,8 +12,11 @@ Drie onderdelen:
 /etc/nginx/sites-enabled   # locatie met symlinks naar actieve configs  
 ## Handige commando's
 `sudo service nginx restart (stop / start)`
+
 `sudo service nginx configtest`
+
 `sudo service nginx status`
+
 `sudo ln -s /etc/nginx/sites-available/xxx /etc/nginx/sites-enabled/`
 ## install
 `sudo apt-get install nginx`
