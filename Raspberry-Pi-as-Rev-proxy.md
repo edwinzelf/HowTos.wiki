@@ -231,15 +231,15 @@ maxretry = 3
 `sudo service fail2ban restart`
 
 ## Handy commands
-`sudo fail2ban-client status`
-`sudo fail2ban-client status nginx-auth`
-`sudo fail2ban-client set nginx-auth unbanip x.x.x.x`
-`sudo iptables -L -n --line-numbers`
-`sudo fail2ban-client set nginx-auth addignoreip x.x.x.x of x.x.x.x/x`
-`sudo fail2ban-client get nginx-auth ignoreip`
+`sudo fail2ban-client status`  
+`sudo fail2ban-client status nginx-auth`  
+`sudo fail2ban-client set nginx-auth unbanip x.x.x.x`  
+`sudo iptables -L -n --line-numbers`  
+`sudo fail2ban-client set nginx-auth addignoreip x.x.x.x of x.x.x.x/x`  
+`sudo fail2ban-client get nginx-auth ignoreip`  
 
-`sudo su:`
-`fail2ban-client status | grep "Jail list:" | sed "s/ //g" | awk '{split($2,a,",");for(i in a) system("fail2ban-client status " a[i])}' | grep "Status\|IP list"
+`sudo su:`  
+`fail2ban-client status | grep "Jail list:" | sed "s/ //g" | awk '{split($2,a,",");for(i in a) system("fail2ban-client status " a[i])}' | grep "Status\|IP list"  
 `
 
 ## Client side Certificate
