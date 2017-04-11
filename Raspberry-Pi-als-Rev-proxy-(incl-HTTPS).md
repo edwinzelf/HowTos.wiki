@@ -1,9 +1,10 @@
 Drie onderdelen:
-- [[NGINX|internal-ref]]
+- [[NGINX|#NGINX]]
 - NGINX
 - Let's Encrypt
 - Fail2ban
 
+<a name="NGINX"/>
 ## NGINX:
 ### Locaties van mappen:
 /etc/nginx                  # root nginx map  
