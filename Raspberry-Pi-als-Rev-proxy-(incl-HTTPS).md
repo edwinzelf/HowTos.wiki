@@ -1,5 +1,3 @@
-# Raspberry Pi als Rev proxy (incl HTTPS)
-
 Drie onderdelen:
 - NGINX
 - Let's Encrypt
