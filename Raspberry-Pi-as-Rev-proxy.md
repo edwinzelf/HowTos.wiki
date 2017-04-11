@@ -11,17 +11,14 @@ Drie onderdelen:
 /etc/nginx/sites-available  # locatie van sites en configs  
 /etc/nginx/sites-enabled   # locatie met symlinks naar actieve configs  
 ## Handige commando's
-`sudo service nginx restart (stop / start)`
-
-`sudo service nginx configtest`
-
-`sudo service nginx status`
-
+`sudo service nginx restart (stop / start)`  
+`sudo service nginx configtest`  
+`sudo service nginx status`  
 `sudo ln -s /etc/nginx/sites-available/xxx /etc/nginx/sites-enabled/`
 ## install
-`sudo apt-get install nginx`
-`cd /etc/nginx`
-`sudo openssl dhparam -out dh2048.pem 2048`
+`sudo apt-get install nginx`  
+`cd /etc/nginx`  
+`sudo openssl dhparam -out dh2048.pem 2048`  
 `sudo nano perfect-forward-secrecy.conf`
 ```
 ssl ciphers "ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AESGCM:RSA+AES:RSA+3DES:!aNULL:!MD5:!DSS";
