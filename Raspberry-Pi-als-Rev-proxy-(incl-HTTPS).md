@@ -1,5 +1,6 @@
 Drie onderdelen:
-- [NGINX]
+- [[NGINX|internal-ref]]
+- NGINX
 - Let's Encrypt
 - Fail2ban
 
