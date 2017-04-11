@@ -1,5 +1,5 @@
 Drie onderdelen:
-- NGINX
+- [NGINX]
 - Let's Encrypt
 - Fail2ban
 
