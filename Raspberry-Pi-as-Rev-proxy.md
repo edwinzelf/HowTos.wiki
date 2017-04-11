@@ -89,9 +89,9 @@ http {
 }
 ```
 ## Empty site maken tbv testen en certificaten maken
-`sudo mkdir -p /data/tempsite/www`
-`sudo mkdir -p /data/tempsite/logs`
-`sudo chown -R www-data:www-data /data/tempsite`
+`sudo mkdir -p /data/tempsite/www`  
+`sudo mkdir -p /data/tempsite/logs`  
+`sudo chown -R www-data:www-data /data/tempsite`  
 `sudo nano /etc/nginx/sites-available/tempsite`
 ```
 server {
@@ -109,11 +109,11 @@ server {
 }
 ```
 Enable deze config door:
-`sudo ln -s /etc/nginx/sites-available/tempsite /etc/nginx/sites-enabled/tempsite`
+`sudo ln -s /etc/nginx/sites-available/tempsite /etc/nginx/sites-enabled/tempsite`  
 
 Nu kun je certificaten aanmaken met Let's encrypt. LE zal dan check files plaatsen op deze website, om te controleren of je de site echt beheerd.  
 Als de certificaten klaar staan, kan deze tempsite weer offline gezet worden door:  
-`sudo rm /etc/nginx/sites-enabled/tempsite`
+`sudo rm /etc/nginx/sites-enabled/tempsite`  
 
 ## Reverse proxy config template HTTP
 Maak een file aan in /etc/nginx/sites-available/  
